@@ -1,0 +1,6 @@
+Aug 26, 2026 12:50:49 AM Q9_ExceptionLogging main
+SEVERE: Invalid age exception occurred.
+InvalidAgeException: Invalid age: User must be 18 or above.
+	at Q9_ExceptionLogging.checkAge(Q9_ExceptionLogging.java:23)
+	at Q9_ExceptionLogging.main(Q9_ExceptionLogging.java:41)
+
